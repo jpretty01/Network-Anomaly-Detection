@@ -1,0 +1,26 @@
+# Network Anomaly Detection System - Dependencies
+# Python 3.9+
+# Install with: pip install -r requirements.txt
+
+# Core data science
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.2
+joblib==1.3.2
+
+# Deep learning
+tensorflow==2.13.0
+
+# Explainability
+shap==0.43.0
+
+# Visualization
+matplotlib==3.7.3
+seaborn==0.12.2
+
+# Notebook support
+jupyter==1.0.0
+ipykernel==6.25.2
+
+# Utilities
+tqdm==4.66.1
